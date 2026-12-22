@@ -45,7 +45,7 @@
 ## 📁 Project Structure
 
 ```
-shanstudio/
+uae-shanstudio/
 ├── src/
 │   ├── App.jsx      # Start page
 │   └── main.jsx     # Entry point
@@ -60,8 +60,8 @@ shanstudio/
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/KausarShangareeva/shanstudio.git
-cd shanstudio
+git clone https://github.com/KausarShangareeva/uae-shanstudio.git
+cd uae-shanstudio
 ```
 
 **2. Install dependencies**
